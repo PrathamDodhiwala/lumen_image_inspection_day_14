@@ -1,5 +1,10 @@
 # LUMEN — Computer Vision Quality Inspection Studio
 
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+
+
 **Day 14 of the 60-Day End-of-Year Project Marathon**
 
 An offline Streamlit image-inspection studio with a graphite/amber visual design, high-contrast controls, image preview, grayscale and gradient views, RGB histograms, heuristic inspection flags, and downloadable reports.
